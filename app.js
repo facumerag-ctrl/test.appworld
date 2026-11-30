@@ -16,6 +16,7 @@ var apps = [
   {id:"sims-3-world-adventures", name:"The Sims 3 World Adventures", category:"Simulación", type:"games", icon:"S", color:"#59824a", rating:4, version:"1.0.0", size:"1.2 MB", packageType:"jad", packagePath:"Apps/TheSims3/TheSims3WorldAdventures.jad", description:"Instala el paquete JAD/COD alojado en GitHub."}
 ];
 
+var githubCdnBase = "https://cdn.jsdelivr.net/gh/facumerag-ctrl/test.appworld@main/";
 var githubRawBase = "https://raw.githubusercontent.com/facumerag-ctrl/test.appworld/main/";
 var githubTreeBase = "https://github.com/facumerag-ctrl/test.appworld/tree/main/";
 var currentSection = "featured";
@@ -39,7 +40,8 @@ function encodeRepoPath(path) {
 }
 
 function getPackageUrl(app) {
-  return githubRawBase + encodeRepoPath(app.packagePath);
+  var base = app.packageType === "jad" ? githubCdnBase : githubRawBase;
+  return base + encodeRepoPath(app.packagePath);
 }
 
 function getPackageFolderUrl(app) {
@@ -145,7 +147,7 @@ function renderDetails() {
   html += '<div class="detail-meta">' + cleanText(app.category) + '<br><span class="rating">' + ratingStars(app.rating) + '</span></div></div>';
   if (app.packageType === "jad") {
     html += '<a class="install" href="' + cleanText(getPackageUrl(app)) + '">Descargar instalador JAD</a>';
-    html += '<div class="description">El JAD y sus archivos se sirven desde GitHub. Que el teléfono abra el instalador depende del navegador y de su soporte para JAD.</div>';
+    html += '<div class="description">El JAD se entrega con el tipo MIME de instalador BlackBerry; sus archivos se sirven desde el repositorio mediante jsDelivr.</div>';
   } else if (app.packageType === "jar") {
     html += '<a class="install" href="' + cleanText(getPackageUrl(app)) + '">Descargar archivo JAR</a>';
     html += '<div class="description">El JAD del repositorio apunta a un servidor externo; este enlace descarga el JAR de GitHub directamente. La tienda no puede confirmar la instalación.</div>';
