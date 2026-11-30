@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="HandheldFriendly" content="true">
+  <meta name="MobileOptimized" content="480">
+  <title>BlackBerry App World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="brand">
+        <img src="APPWORLDLOGO.png" alt="BlackBerry">
+        <div class="brand-name">App <strong>World</strong><small>BlackBerry</small></div>
+      </div>
+      <div class="account"><a href="#" onclick="showNotice('Inicia sesión con tu BlackBerry ID para continuar.'); return false;">Iniciar sesión</a></div>
+    </header>
+
+    <form class="search" onsubmit="searchApps(); return false;">
+      <input id="searchBox" type="text" name="q" value="" placeholder="Buscar aplicaciones" aria-label="Buscar aplicaciones">
+      <input type="submit" value="Buscar">
+    </form>
+
+    <nav class="tabs">
+      <a id="tab-featured" class="selected" href="#" onclick="showSection('featured'); return false;">Destacados</a>
+      <a id="tab-apps" href="#" onclick="showSection('apps'); return false;">Aplicaciones</a>
+      <a id="tab-games" href="#" onclick="showSection('games'); return false;">Juegos</a>
+      <a id="tab-mine" href="#" onclick="showSection('mine'); return false;">Mis apps</a>
+    </nav>
+
+    <main>
+      <div id="homeView">
+        <div id="promo" class="promo">
+          <img src="GETITATAPPWORLD.png" alt="Get it at BlackBerry App World">
+        </div>
+
+        <div class="section-heading">
+          <h1 id="sectionTitle">Aplicaciones destacadas</h1>
+          <span id="resultCount"></span>
+        </div>
+
+        <div id="appList" class="app-list"></div>
+        <div id="emptyMessage" class="empty" style="display:none">No se encontraron aplicaciones.</div>
+        <div class="footer-note">BlackBerry App World &nbsp; | &nbsp; Catálogo de demostración</div>
+      </div>
+
+      <div id="detailView" class="detail" style="display:none">
+        <a class="back" href="#" onclick="closeDetails(); return false;">&laquo; Volver a la tienda</a>
+        <div id="detailContent"></div>
+      </div>
+      <div id="notice" class="notice" style="display:none"></div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
