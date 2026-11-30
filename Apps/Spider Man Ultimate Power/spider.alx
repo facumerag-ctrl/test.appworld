@@ -1,0 +1,14 @@
+﻿<loader version="1.0">
+<application id="spider">
+<name>spider</name>
+<description>Nguoi nhen phieu luu</description>
+<version>1.0</version>
+<vendor>Gameloft inc.</vendor>
+<copyright>bbvn.net</copyright>
+<fileset Java="1.38">
+<files>
+spider.cod
+</files>
+</fileset>
+</application>
+</loader>

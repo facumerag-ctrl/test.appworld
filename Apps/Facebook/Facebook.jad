@@ -1,0 +1,26 @@
+Manifest-Version: 1.0
+RIM-COD-Module-Name: net_rim_bb_facebook
+RIM-COD-Module-Dependencies: com_rim_bb_facebook;net_rim_bb_facebook_lib;net_rim_bb_facebook_resource_en;net_rim_bb_facebook_resource_large;net_rim_bb_facebook_resource
+RIM-COD-URL: net_rim_bb_facebook.cod
+RIM-COD-SHA1: 45cb4d28e35326fb8c123398dc152f673e267b51
+RIM-COD-Size: 14600
+RIM-COD-URL-1: com_rim_bb_facebook.cod
+RIM-COD-SHA1-1: 8392cec998281b2c5b3e5b8d5a96e96eba7762f3
+RIM-COD-Size-1: 7884
+RIM-COD-URL-2: net_rim_bb_facebook_lib.cod
+RIM-COD-SHA1-2: d08adf8b7058dd99cfdc80ebb8de4cc047412e88
+RIM-COD-Size-2: 1973650
+RIM-COD-URL-3: net_rim_bb_facebook_resource_en.cod
+RIM-COD-SHA1-3: 05a1f69542201f4ecd32dfc37433bb96f596cb74
+RIM-COD-Size-3: 23224
+RIM-COD-URL-4: net_rim_bb_facebook_resource_large.cod
+RIM-COD-SHA1-4: c0a08711ae233ed46b8431dd2ebaff71403e4b3f
+RIM-COD-Size-4: 315066
+RIM-COD-URL-5: net_rim_bb_facebook_resource.cod
+RIM-COD-SHA1-5: d239e2cdfc2a4a688ea83031700c3cb1823eb6d8
+RIM-COD-Size-5: 276562
+MIDlet-Name: Facebook
+MIDlet-Version: 3.3.0.11
+MIDlet-Vendor: Research In Motion Limited
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0

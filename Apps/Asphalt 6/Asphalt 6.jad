@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+RIM-COD-Module-Name: Asphalt 6
+RIM-COD-Module-Dependencies: net_rim_cldc
+RIM-COD-URL: Asphalt%206.cod
+RIM-COD-SHA1: 0583a0ebedba36e58c6be40ec26f360cfaa46d50
+RIM-COD-Size: 3270228
+MIDlet-Name: Asphalt 6
+MIDlet-Version: 1.0.0
+MIDlet-Vendor: Gameloft S.A.
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0

@@ -1,0 +1,23 @@
+Manifest-Version: 1.0
+RIM-COD-Module-Name: net_rim_bb_twitter
+RIM-COD-Module-Dependencies: net_rim_bb_twitter_lib;net_rim_bb_twitter_resource_en;net_rim_bb_twitter_resources_large;net_rim_bb_twitter_resources_small
+RIM-COD-URL: net_rim_bb_twitter.cod
+RIM-COD-SHA1: c0743c777c03b973e92ce190bc5171326f7393cb
+RIM-COD-Size: 841538
+RIM-COD-URL-1: net_rim_bb_twitter_lib.cod
+RIM-COD-SHA1-1: d10b411d895bdd302dcf9e63b0eba3ca9f550bb8
+RIM-COD-Size-1: 675494
+RIM-COD-URL-2: net_rim_bb_twitter_resource_en.cod
+RIM-COD-SHA1-2: 6992bb680523a1528c8c9306e2c7836726d762e1
+RIM-COD-Size-2: 12832
+RIM-COD-URL-3: net_rim_bb_twitter_resources_large.cod
+RIM-COD-SHA1-3: 41077367c6350e204568bdf8db62118886b0ccbd
+RIM-COD-Size-3: 347866
+RIM-COD-URL-4: net_rim_bb_twitter_resources_small.cod
+RIM-COD-SHA1-4: 387136f76d4830ff3a0c5fe80056092024fc9658
+RIM-COD-Size-4: 364218
+MIDlet-Name: Twitter
+MIDlet-Version: 4.0.0.17
+MIDlet-Vendor: Research In Motion Limited
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0

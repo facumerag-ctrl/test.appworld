@@ -1,0 +1,20 @@
+URL-TEMPLATE-GAME: http://dedomil.net/games/
+MIDlet-Icon: /icon.png
+TITLE-GLCLUB: 0
+MIDlet-Vendor: Gameloft SA
+IGP-FREEMIUM: SMIF=0;
+MIDlet-Version: 1.2.0
+TITLE-FREEMIUM: 0
+MicroEdition-Profile: MIDP-2.0
+IGP-VERSION: 2.3
+MicroEdition-Configuration: CLDC-1.1
+MIDlet-Jar-URL: http://dedomil.net/games/4575/download-jar/63143
+IGP-CATEGORIES: SCFR=SCFR;GMCL=GMCL;CCTL=CCTL;
+MIDlet-Description: Visit dedomil.net for more games!
+IGP-PROMOS: ASP6=ASP6;RF15=RF15;CRSM=CRSM;
+MIDlet-1: Asphalt Nitro, /icon.png, GloftASGM
+MIDlet-Name: Asphalt Nitro
+URL-OPERATOR: http://dedomil.net/games/
+MIDlet-Jar-Size: 1322235
+URL-SUPPORT: http://dedomil.net/support.php
+

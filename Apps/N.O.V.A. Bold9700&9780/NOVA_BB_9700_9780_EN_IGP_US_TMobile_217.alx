@@ -1,0 +1,12 @@
+<loader version="1.0">
+<application id="NOVA_BB_9700_9780_EN_IGP_US_TMobile_217">
+<name>N.O.V.A.</name>
+<description>Fight for human survival against aliens</description>
+<version>2.1.7</version>
+<vendor>Gameloft SA</vendor>
+<copyright>Copyright (c) 2011 Gameloft</copyright>
+<fileset Java="1.0">
+<files>NOVA_BB_9700_9780_EN_IGP_US_TMobile_217.cod</files>
+</fileset>
+</application>
+</loader>

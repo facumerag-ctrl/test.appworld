@@ -1,0 +1,18 @@
+<loader version="1.0">
+<application id="towerbloxx_v1719">
+<name>towerbloxx_v1719</name>
+<description>ALXmake V1.0 make</description>
+<version>0</version>
+<vendor>ALXmake</vendor>
+<copyright>Copyright (c) www.beyondwork.com.cn</copyright>
+<fileset Java="1.25">
+<directory />
+<files>
+towerbloxx_v1719.cod
+towerbloxx_v1719-1.cod
+towerbloxx_v1719-2.cod
+towerbloxx_v1719-3.cod
+</files>
+</fileset>
+</application>
+</loader>

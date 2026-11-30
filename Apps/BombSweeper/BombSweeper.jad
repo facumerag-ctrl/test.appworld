@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+RIM-COD-Module-Name: BombSweeper
+RIM-COD-Module-Dependencies: net_rim_cldc
+RIM-COD-URL: BombSweeper.cod
+RIM-COD-SHA1: 8f61cb6367ee78e784c7da90d77696ab4cf8df9b
+RIM-COD-Size: 20292
+MIDlet-Name: BombSweeper
+MIDlet-Version: 1.0.0
+MIDlet-Vendor: Unknown
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0

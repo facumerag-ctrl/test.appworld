@@ -1,0 +1,12 @@
+<loader version="1.0"> 
+<application id="Asphalt4_BlackBerry9000_EN_IGPL_RIM_101"> 
+<name>Asphalt4</name> 
+<description>Become a VIP and own the urban racing world</description> 
+<version>1.0.0</version> 
+<vendor>Gameloft S.A.</vendor> 
+<copyright>Copyright (c) 2008 Gameloft</copyright> 
+<fileset Java="1.0"> 
+<files>Asphalt4_Bb_Bold.cod</files> 
+</fileset> 
+</application> 
+</loader> 

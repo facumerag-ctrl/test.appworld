@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+RIM-COD-Module-Name: TheSims3WorldAdventures
+RIM-COD-Module-Dependencies: net_rim_cldc
+RIM-COD-URL: TheSims3WorldAdventures.cod
+RIM-COD-SHA1: 8ddbd53cc8df49a53bca797c8131d639892ba6b6
+RIM-COD-Size: 1259510
+MIDlet-Name: The Sims 3 World Adventures
+MIDlet-Version: 1.0.0
+MIDlet-Vendor: Electronic Arts
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0

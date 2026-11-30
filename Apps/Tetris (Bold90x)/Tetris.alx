@@ -1,0 +1,12 @@
+<loader version="1.0">
+<application id="Tetris">
+<name>Tetris</name>
+<description>Tetris</description>
+<version>4.32.91</version>
+<vendor>Electronic Arts</vendor>
+<copyright>(c) 2009 Enjoy!</copyright>
+<fileset Java="1.0">
+<directory ></directory>
+<files>Tetris.cod</files></fileset>
+</application>
+</loader>
